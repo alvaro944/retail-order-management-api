@@ -9,9 +9,9 @@ Aplicación web para gestionar productos, clientes, inventario y pedidos de Reta
 - React Router, TanStack Query y Axios
 - Tailwind CSS
 
-## Desarrollo
+## Desarrollo local
 
-Desde este directorio, instala las dependencias y arranca el servidor de desarrollo:
+Esta sección sirve para ejecutar el frontend en local. Desde este directorio, instala las dependencias y arranca el servidor de desarrollo:
 
 ```bash
 npm ci
