@@ -53,6 +53,14 @@ Phase 10 is implemented:
 
 This repository uses GitHub Actions for Maven continuous integration.
 
+## Cómo ejecutar los tests
+
+Ejecuta la suite backend con Maven:
+
+```bash
+mvn clean verify
+```
+
 ## Project Structure
 
 ```text
