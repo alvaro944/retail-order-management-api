@@ -562,3 +562,9 @@ Error payloads are returned as RFC 9457 `ProblemDetail` responses with a `path` 
 ## Immediate Next Step
 
 The next planned step after Phase 10 is the Advanced Evolution track, starting with domain events if still justified.
+
+## How To Contribute
+
+- Create a dedicated branch from `main` for each task or phase before making changes.
+- Run the automated tests (see [Run the Tests](#run-the-tests)) and perform manual testing if the change affects API behavior.
+- Open a Pull Request with scoped changes and a clear description once validations have passed.
