@@ -53,6 +53,10 @@ Phase 10 is implemented:
 
 This repository uses GitHub Actions for Maven continuous integration.
 
+## Cómo ejecutar los tests
+
+Consulta la sección existente [Run the Tests](#run-the-tests).
+
 ## Project Structure
 
 ```text
