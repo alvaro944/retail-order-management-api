@@ -2,7 +2,7 @@
 
 Backend API for managing products, customers, inventory, and orders in a retail environment. The project is designed as a clean modular monolith with a phased roadmap, making it suitable both for learning and as a strong backend portfolio piece.
 
-## Current Status
+## Current Status: Phase 10
 
 Phase 10 is implemented:
 
